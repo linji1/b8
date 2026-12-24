@@ -207,7 +207,24 @@ $(document).ready(function() {
     </div>
 </div>
 <!-- 搜索框结束 -->
-<div id="menu_toggle1" onclick="openLogin1()"><i style="color: #888;font-size: 20px;position: absolute;right: 20px;top: 16px;z-index: 9999;height: 50px;font-weight: 300;cursor: pointer;" class="fa fa-user"></i></div><div class="navbar-wrap">
+<div class="dropdown">
+<span class="dropbtn" onclick="openDropdown()"><i style="color: #888;font-size: 20px;position: absolute;right: 20px;top: 16px;z-index: 9999;height: 50px;font-weight: 300;cursor: pointer;" class="fa fa-user"></i></span>
+<div class="dialog-Dropdown-plane">
+    <div class="dialog-Dropdown-mask" onclick="closeDropdown()"></div>
+  <div class="dropdown-content">
+    <a href="https://linji.cn/index.php?act=add"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-edit"></i> 发布文章</a>
+    <a href="/comment.html"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-comment"></i> 文章评论</a>
+   <a href="/b0/561.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 个人信息</a>
+   <a href="/b0/759.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 肖乐档案</a>
+      <a href="/b0/914.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 漫露档案</a>
+      <a href="/b0/1231.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 林琳档案</a>
+      <a href="https://jz.linji.cn"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf157</i> 资金明细</a>
+    <a href="https://linji.cn/index.php?act=set"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-cog"></i> 全局设置</a>
+    <a href="https://linji.cn/index.php?act=wid"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-wrench"></i> 边栏设置</a>
+    <a href="https://linji.cn/index.php?act=logout"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-power-off"></i> 退出登录</a>
+</div>
+</div>
+</div><div class="navbar-wrap">
   <div class="box-m">
     <div class="logo">
       <h2 id="title"><a href="/">老林笔记</a></h2>   
@@ -219,7 +236,7 @@ $(document).ready(function() {
 <li><a href="https://p.linji.cn" target="_blank">导航</a></li>
 <li><a href="https://linji.cn/file/" target="_blank">网盘</a></li>
 <li><a href="https://jz.linji.cn/" target="_blank">记帐</a></li>
-<li><a href="http://m.linji.cn/" target="_blank">朋友圈</a></li><li><a href="javascript:void(0);" onclick="openLogin1()">登录</a></li>      </ul>   
+<li><a href="http://m.linji.cn/" target="_blank">朋友圈</a></li><li><a href="/index.php?act=add">发布</a></li><li><a href="/index.php?act=set">设置</a></li><li><a href="/index.php?act=wid">边栏</a></li><li><a href="/index.php?act=logout">退出</a></li>      </ul>   
       </div>
 </div>
 <div class="other-wrap collapse">
@@ -603,9 +620,9 @@ document.body.addEventListener('input', POWERMODE);
 <div class="text">
 大暴雨后的彩虹
 <center><a href="/assets3/file/2020/02/b_001856_1795900843.webp" data-fancybox="gallery" data-caption=""><img src="/assets3/file/2020/02/b_001856_1795900843.webp" style="max-width:100%;"></a></center></div>
-<p class="time clb">闲说 2013-07-04 00:06:33 通过 网页 <i class="iconfont icon-view"></i> 浏览(4279) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<p class="time clb">闲说 2013-07-04 00:06:33 通过 网页 <i class="iconfont icon-view"></i> 浏览(4312) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
-	<a href="JavaScript:history.back();">返回</a></p></div></div>  
+	<a id="zd-429" href="javascript:void(0)" onclick="zdlog('429')">置顶</a>&nbsp;<a href="/index.php?act=edit&id=429" title="编辑文章">编辑</a>&nbsp;<a href="javascript:void(0)" onclick="dellog('429','1')">删除</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
 <div style="overflow: hidden;margin-bottom: 10px;">
 
@@ -714,7 +731,7 @@ document.getElementById("copyrightYear").innerHTML=now.getFullYear();
 </div>
 <script type="text/javascript" async language="javascript" src="/assets/js/layer.js"></script>
 <script type="text/javascript" async language="javascript" src="/assets/js/ajax.js"></script>
-
+<script type="text/javascript" async language="javascript" src="/assets/js/admin.js"></script>
 <!--手机端底部导航开始-->
 <div class="layout-footer">
     <div class="bottom_nav">
